@@ -12,16 +12,18 @@ Pipeline bao gồm các bước: Extract → Transform → Load, tập trung và
 - python-dotenv
 
 ## Project Structure
+
+```bash
 retail-etl-pipeline/
 ├── etl_pipeline.py          # Main ETL script
-├── .env                     # Configuration (không commit)
 ├── .env.example             # Mẫu config
+├── .env                     # Configuration (không commit)
 ├── .gitignore
 ├── README.md
-└── data/                    # Chứa file dữ liệu và database
-├── Online Retail.xlsx
-└── retail.db
-
+└── data/                    # Chứa file dữ liệu và database (không commit)
+    ├── Online Retail.xlsx
+    └── retail.db
+```
 ## How to Run
 
 1. Clone repository:
