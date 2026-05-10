@@ -17,10 +17,10 @@ Pipeline bao gồm các bước: Extract → Transform → Load, tập trung và
 retail-etl-pipeline/
 ├── etl_pipeline.py          # Main ETL script
 ├── .env.example             # Mẫu config
-├── .env                     # Configuration (không commit)
+├── .env                     # Configuration 
 ├── .gitignore
 ├── README.md
-└── data/                    # Chứa file dữ liệu và database (không commit)
+└── data/                    # Chứa file dữ liệu và database 
     ├── Online Retail.xlsx
     └── retail.db
 ```
